@@ -5,6 +5,10 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegrationtestingAspire.MVC", "IntegrationtestingAspire.MVC\IntegrationtestingAspire.MVC.csproj", "{018BA87D-136D-4C65-AA8F-CA18D26B8E2E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegrationtestingAspire.AppHost", "IntegrationtestingAspire.AppHost\IntegrationtestingAspire.AppHost.csproj", "{AAA17817-DEC5-4C6D-9D54-FD46911FDCAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegrationtestingAspire.ServiceDefaults", "IntegrationtestingAspire.ServiceDefaults\IntegrationtestingAspire.ServiceDefaults.csproj", "{6CD9C55D-295E-716B-6FB2-AFAE869CEECF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,8 +19,19 @@ Global
 		{018BA87D-136D-4C65-AA8F-CA18D26B8E2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{018BA87D-136D-4C65-AA8F-CA18D26B8E2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{018BA87D-136D-4C65-AA8F-CA18D26B8E2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAA17817-DEC5-4C6D-9D54-FD46911FDCAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAA17817-DEC5-4C6D-9D54-FD46911FDCAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAA17817-DEC5-4C6D-9D54-FD46911FDCAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAA17817-DEC5-4C6D-9D54-FD46911FDCAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CD9C55D-295E-716B-6FB2-AFAE869CEECF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CD9C55D-295E-716B-6FB2-AFAE869CEECF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CD9C55D-295E-716B-6FB2-AFAE869CEECF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CD9C55D-295E-716B-6FB2-AFAE869CEECF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {638097AE-DD2F-4FCB-AC48-A71396BA279D}
 	EndGlobalSection
 EndGlobal
